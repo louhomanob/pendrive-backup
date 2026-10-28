@@ -1,4 +1,4 @@
 Sunday     9:00  Algorithms
-Monday    10:00  Networks
+Monday     8:00  Networks
 Tuesday    9:00  Networks lab
 Wednesday 11:00  Operating systems
