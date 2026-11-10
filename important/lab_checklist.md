@@ -1,0 +1,3 @@
+- [x] cable
+- [x] laptop
+- [ ] sleep
