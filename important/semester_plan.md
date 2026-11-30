@@ -1,2 +1,0 @@
-- attend classes
-- start assignments early
